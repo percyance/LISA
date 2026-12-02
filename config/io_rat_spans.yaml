@@ -1,0 +1,208 @@
+# Usable time of every decoded rat session (Petersen & Buzsaki 2020, DANDI 000059, version 0.250624.0444): the stretches on
+# which the rat's features and its spike-tracking SNR are computed (lisa.io.rat, spans "decoding" and "tracking").
+# Derived once from the processed NWB file of each session (Temperature, trials) with lisa.io.rat.derive_spans, which
+# states both rules in full:
+#   first  the first session of each rat: the maze period (first trial start - 5 s to last trial stop + 5 s) where the
+#          septal temperature (1 s running median) stays within 1 C of its median before the first "Cooling on" trial; a
+#          session without a temperature signal (MS10) uses the trial labels instead (before the first "Cooling on" trial,
+#          and from the first "Post-Cooling" trial on); runs shorter than 30 s are dropped.
+#   later  every later session: the same maze period and tolerance around the pre-cooling median (missing readings
+#          ignored), or around 37 C when that block was warmed above 38 C or the trials carry no cooling labels; runs are
+#          also split where the temperature readings stop for more than 1 s; runs shorter than 30 s are dropped.
+# Times in seconds on the session clock (sample 0 of the raw file at 0 s), as derived (not rounded).
+sub-MS10_ses-Peter-MS10-170307-154746-concat:
+  rule: first
+  basis: "labels: before the first 'Cooling on' trial, from the first 'Post-Cooling' trial (no temperature signal)"
+  spans: [[3517.8536, 3843.76425], [4749.894, 5374.2395]]
+sub-MS10_ses-Peter-MS10-170311-180956-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[70.8184, 524.70835], [1222.20635, 1977.75635]]
+sub-MS10_ses-Peter-MS10-170313-122631-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[89.90195, 437.51345], [1135.01165, 1829.48475], [2527.00795, 2721.61445]]
+sub-MS10_ses-Peter-MS10-170314-163038:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[16.4602, 440.5983], [1138.09555, 1640.6618]]
+sub-MS10_ses-Peter-MS10-170317-153237-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[166.48445, 643.40015], [1340.8982, 2452.0099]]
+sub-MS10_ses-Peter-MS10-170319-180352-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[19.5289, 474.019], [1171.51695, 1997.0191]]
+sub-MS10_ses-Peter-MS10-170320-212321-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[55.41725, 582.92285], [1280.4302, 2273.34065]]
+sub-MS10_ses-Peter-MS10-170321-164406-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[205.3201, 750.07755], [1447.5861, 2116.57105]]
+sub-MS10_ses-Peter-MS10-170323-173246:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[33.78175, 533.29175], [1230.80085, 1757.5929]]
+sub-MS12_ses-Peter-MS12-170713-093400-concat:
+  rule: first
+  basis: "septal temperature (1 s running median) within 1.0 C of its pre-cooling median 36.87 C"
+  spans: [[14122.01405, 14561.25125], [15298.69105, 15689.17245]]
+sub-MS12_ses-Peter-MS12-170714-122034-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.79 C (pre-cooling median); runs split where the readings stop"
+  spans: [[6829.59865, 7104.6023], [7108.61045, 7305.0095], [8097.41375, 8393.46645], [9252.401, 9370.7871]]
+sub-MS12_ses-Peter-MS12-170716-172307-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.10 C (pre-cooling median); runs split where the readings stop"
+  spans: [[7017.7564, 7503.4498], [8390.6076, 8683.777]]
+sub-MS12_ses-Peter-MS12-170717-111614-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.69 C (pre-cooling median); runs split where the readings stop"
+  spans: [[14637.7587, 15136.1848], [16006.91015, 16406.5079]]
+sub-MS12_ses-Peter-MS12-170718-101720-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.42 C (pre-cooling median); runs split where the readings stop"
+  spans: [[16915.25255, 17424.67835], [18435.2056, 18718.46725]]
+sub-MS12_ses-Peter-MS12-170719-095305-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.57 C (pre-cooling median); runs split where the readings stop"
+  spans: [[19122.82715, 19503.68375], [19514.1613, 19573.18345], [20585.43535, 20937.71865], [22056.8741, 22318.7201]]
+sub-MS12_ses-Peter-MS12-170720-093528-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.59 C (pre-cooling median); runs split where the readings stop"
+  spans: [[11076.10935, 11698.6129], [12606.97815, 13461.60445]]
+sub-MS12_ses-Peter-MS12-170723-141121-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.61 C (pre-cooling median); runs split where the readings stop"
+  spans: [[9782.43475, 10418.7376], [11691.5272, 12119.9736]]
+sub-MS13_ses-Peter-MS13-171127-133330-concat:
+  rule: first
+  basis: "septal temperature (1 s running median) within 1.0 C of its pre-cooling median 35.78 C"
+  spans: [[9503.6841, 9998.28645], [10239.46715, 10521.046], [11047.69715, 11670.1607]]
+sub-MS13_ses-Peter-MS13-171128-113924-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.40 C (pre-cooling median); runs split where the readings stop"
+  spans: [[13646.61245, 14242.13535], [14731.47145, 15548.1427]]
+sub-MS13_ses-Peter-MS13-171129-105507-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.73 C (pre-cooling median); runs split where the readings stop"
+  spans: [[13420.86705, 14018.365], [14753.84015, 15492.92355]]
+sub-MS13_ses-Peter-MS13-171130-121758-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.33 C (pre-cooling median); runs split where the readings stop"
+  spans: [[6829.48465, 7268.69795], [7736.10175, 8330.63325], [9063.15025, 9416.0927]]
+sub-MS13_ses-Peter-MS13-171201-130527-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.47 C (pre-cooling median); runs split where the readings stop"
+  spans: [[12328.46565, 12728.34755], [13169.91925, 13909.1943]]
+sub-MS21_ses-Peter-MS21-180621-141817-concat:
+  rule: first
+  basis: "septal temperature (1 s running median) within 1.0 C of its pre-cooling median 37.03 C"
+  spans: [[40.61735, 346.79515], [1050.17995, 1516.26715]]
+sub-MS21_ses-Peter-MS21-180622-174411:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling block warmed to 40.11 C); runs split where the readings stop"
+  spans: [[1004.53865, 1837.1175]]
+sub-MS21_ses-Peter-MS21-180623-170717-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling block warmed to 42.21 C); runs split where the readings stop"
+  spans: [[953.10215, 1776.9899]]
+sub-MS21_ses-Peter-MS21-180625-153927-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.03 C (pre-cooling median); runs split where the readings stop"
+  spans: [[53.55295, 351.2477], [1061.56545, 1794.47405]]
+sub-MS21_ses-Peter-MS21-180627-143449-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (no cooling labels); runs split where the readings stop"
+  spans: [[2282.6834, 2636.0759], [3515.9364, 4206.4382]]
+sub-MS21_ses-Peter-MS21-180628-155921-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.04 C (pre-cooling median); runs split where the readings stop"
+  spans: [[39.81395, 504.8179], [983.17955, 1745.62835]]
+sub-MS21_ses-Peter-MS21-180629-110332-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.93 C (pre-cooling median); runs split where the readings stop"
+  spans: [[6374.8617, 6743.6948], [7401.39, 8065.99335]]
+sub-MS21_ses-Peter-MS21-180711-112927-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.07 C (pre-cooling median); runs split where the readings stop"
+  spans: [[7041.14405, 7620.46755], [8450.0045, 9090.6751]]
+sub-MS21_ses-Peter-MS21-180719-155941-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[154.25935, 905.21705], [1602.72715, 2403.6326]]
+sub-MS21_ses-Peter-MS21-180720-110037-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling block warmed to 41.52 C); runs split where the readings stop"
+  spans: [[15133.0005, 15872.86705], [15938.5974, 15990.7867]]
+sub-MS21_ses-Peter-MS21-180724-144402-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.55 C (pre-cooling median); runs split where the readings stop"
+  spans: [[9997.1139, 10351.68095], [11294.39595, 12077.87655]]
+sub-MS21_ses-Peter-MS21-180730-120605-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.37 C (pre-cooling median); runs split where the readings stop"
+  spans: [[6149.7709, 6412.44235], [6414.7672, 6549.2611], [6552.8026, 6647.85665], [7143.71745, 7382.37325], [7384.23985, 7841.4774]]
+sub-MS21_ses-Peter-MS21-180802-120147-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.77 C (pre-cooling median); runs split where the readings stop"
+  spans: [[11139.9349, 11602.33045], [12187.35385, 13063.814]]
+sub-MS21_ses-Peter-MS21-180803-142301-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.42 C (pre-cooling median); runs split where the readings stop"
+  spans: [[6956.83795, 7332.44575], [8110.0354, 8503.61755]]
+sub-MS22_ses-Peter-MS22-180621-131028-concat:
+  rule: first
+  basis: "septal temperature (1 s running median) within 1.0 C of its pre-cooling median 39.22 C"
+  spans: [[19.1542, 495.79905], [852.5328, 925.39615], [1878.8862, 1998.45575], [2606.1032, 2767.8542]]
+sub-MS22_ses-Peter-MS22-180622-115734-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling block warmed to 38.05 C); runs split where the readings stop"
+  spans: [[8896.68505, 9006.1134], [9027.31245, 9057.66105], [9654.3588, 9984.11045]]
+sub-MS22_ses-Peter-MS22-180623-170141-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.59 C (pre-cooling median); runs split where the readings stop"
+  spans: [[2374.0439, 2677.87185], [3409.69715, 3901.9832]]
+sub-MS22_ses-Peter-MS22-180625-162932-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.34 C (pre-cooling median); runs split where the readings stop"
+  spans: [[10.5354, 516.77085], [1227.6803, 1682.30965]]
+sub-MS22_ses-Peter-MS22-180626-110916-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.43 C (pre-cooling median); runs split where the readings stop"
+  spans: [[25198.2004, 25505.1199], [26161.58205, 26735.3896]]
+sub-MS22_ses-Peter-MS22-180627-114856-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.13 C (pre-cooling median); runs split where the readings stop"
+  spans: [[9008.5353, 9474.40605], [10217.4643, 11081.2255]]
+sub-MS22_ses-Peter-MS22-180628-120341-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.11 C (pre-cooling median); runs split where the readings stop"
+  spans: [[9763.00055, 10223.6045], [10967.6692, 11830.2469]]
+sub-MS22_ses-Peter-MS22-180629-110319-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.03 C (pre-cooling median); runs split where the readings stop"
+  spans: [[6352.49895, 6746.47275], [7573.0102, 7996.13265]]
+sub-MS22_ses-Peter-MS22-180711-112912-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 36.45 C (pre-cooling median); runs split where the readings stop"
+  spans: [[4832.75405, 5272.4002], [5947.1191, 6467.80355]]
+sub-MS22_ses-Peter-MS22-180712-102504-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.43 C (pre-cooling median); runs split where the readings stop"
+  spans: [[8166.43785, 8781.15145], [9513.418, 10405.6189]]
+sub-MS22_ses-Peter-MS22-180719-122813-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.00 C (pre-cooling median); runs split where the readings stop"
+  spans: [[8258.7678, 8770.3027], [9467.8127, 9810.4889]]
+sub-MS22_ses-Peter-MS22-180720-110055-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.38 C (pre-cooling median); runs split where the readings stop"
+  spans: [[13591.84995, 14163.6991], [14966.1379, 15423.6089]]
+sub-MS22_ses-Peter-MS22-180724-144421-concat:
+  rule: later
+  basis: "maze period (trials), septal temperature (1 s running median) within 1.0 C of 37.77 C (pre-cooling median); runs split where the readings stop"
+  spans: [[8104.0063, 8379.6935], [9412.35415, 9610.9867]]

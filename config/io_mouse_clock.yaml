@@ -1,0 +1,17 @@
+# Clock offset of the behavioral data of every decoded mouse session (Zempolich & Schneider, DANDI 001259, version
+# 0.261013.2200). In the released files the lever encoder, the trials and the epochs run on a clock that is ahead of the
+# electrophysiology clock (ElectricalSeries and units start at 0 s) by a constant that differs between sessions:
+#   recording time = behavior time - offset_s.
+# Measured once from the public data: for every lag, the squared correlation between each released unit's firing rate and
+# the lever speed shifted by the lag, summed over units; lags scanned in 50 ms steps over +-1500 s, then in 5 ms steps over
+# +-3 s around the coarse peak. halves_agree_s: the difference between the lags found on the first and on the second half
+# of the behavior (sessions with a value above 0.1 s would not be used).
+sub-m74_ses-240815: {offset_s: 988.39, halves_agree_s: 0.0049999999999954525}
+sub-m75_ses-240817: {offset_s: 1065.13, halves_agree_s: 0.02500000000009095}
+sub-m76_ses-240815: {offset_s: 941.395, halves_agree_s: 0.01999999999998181}
+sub-m77_ses-240812: {offset_s: 1059.605, halves_agree_s: 0.07500000000004547}
+sub-m78_ses-240812: {offset_s: 867.89, halves_agree_s: 0.0049999999999954525}
+sub-m78_ses-240813: {offset_s: 996.4250000000001, halves_agree_s: 0.0}
+sub-m79_ses-240819: {offset_s: 1044.585, halves_agree_s: 0.0}
+sub-m80_ses-240819: {offset_s: 1043.31, halves_agree_s: 0.005000000000109139}
+sub-m81_ses-240817: {offset_s: 1017.975, halves_agree_s: 0.0049999999999954525}

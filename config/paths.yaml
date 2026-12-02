@@ -1,0 +1,12 @@
+# Data and results folders. As shipped, the files of each dataset go in data/<dataset>/ and every computed file goes
+# below results/, both inside this repository folder (git ignores both). Relative paths are taken from the repository
+# folder; absolute paths (or ~) can point anywhere, for example to a larger disk for the rat data. The environment
+# variable LISA_PATHS may name another file of this form instead.
+data:
+  human: data/human
+  monkey_i: data/monkey_i
+  monkey_n: data/monkey_n
+  monkey_lni: data/monkey_lni
+  rat: data/rat
+  mouse: data/mouse
+results: results

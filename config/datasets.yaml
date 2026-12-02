@@ -1,0 +1,378 @@
+# Datasets of the paper: sources, decoded variables and the sessions of every figure (read with lisa.config.datasets()).
+#
+# Keys are the dataset keys of lisa.io (lisa/io/<key>.py reads a dataset). Session
+# names are those of the public archives: the file stem for the Zenodo, G-Node GIN and figshare files, and
+# sub-<subject>_ses-<session> (the asset name without its modality suffix) for the DANDI datasets.
+#   name             display name in the paper
+#   reference        the paper that describes the data
+#   archive          where the files are (repository, identifiers, license)
+#   variables        the decoded behavioral variables (Behavior.names of the reader), and what they are
+#   sessions         the sessions decoded in Fig. 3, Fig. 4 and Supplementary Table 2 (97 in all), in a fixed order
+#   fig1_session     the session shown in Fig. 1 and Supplementary Fig. S1
+#   corner_session   for every decoded session, the session whose spike-tracking SNR sets its high-pass corner (Methods):
+#                    one session per dataset for Monkey I and Monkey N (the Fig. 1 session), the session itself for
+#                    Monkeys L + Ni and the mouse, and per rat its first session with a valid spike-tracking SNR
+
+human:
+  name: Human
+  reference: "Vanhoyland M, Janssen P, Theys T. Single-neuron correlates of visual consciousness in human lateral occipital
+    complex. Nat Commun 16, 11008 (2025)."
+  archive:
+    repository: figshare
+    title: "Perception human LOC: Utah array recordings"
+    doi: 10.6084/m9.figshare.28319411
+    license: CC BY 4.0
+    zip_file: FLASH SUPPRESSION.zip
+    zip_url: https://ndownloader.figshare.com/files/55743290
+  variables: []
+  sessions: []
+  fig1_session: A2_FLASHSUPPRESSION
+
+monkey_i:
+  name: Monkey I
+  reference: "O'Doherty JE, Cardoso MMB, Makin JG, Sabes PN. Nonhuman primate reaching with multichannel sensorimotor cortex
+    electrophysiology. Zenodo (2017)."
+  archive:
+    repository: zenodo
+    doi: 10.5281/zenodo.583331
+    license: CC BY 4.0
+    mat_record: 3854034
+    # Zenodo record holding <session>.nwb (the broadband supplement of each session; latest version of each record)
+    broadband_records:
+      indy_20160622_01: 1488441
+      indy_20160624_03: 1486148
+      indy_20160627_01: 1484825
+      indy_20160630_01: 1473704
+      indy_20160915_01: 1467954
+      indy_20160916_01: 1467051
+      indy_20160921_01: 1451794
+      indy_20160927_04: 1433943
+      indy_20160927_06: 1432819
+      indy_20160930_02: 1421881
+      indy_20160930_05: 1421311
+      indy_20161005_06: 1419774
+      indy_20161006_02: 1419173
+      indy_20161007_02: 1413593
+      indy_20161011_03: 1412636
+      indy_20161013_03: 1412095
+      indy_20161014_04: 1411979
+      indy_20161017_02: 1411883
+      indy_20161024_03: 1411475
+      indy_20161025_04: 1410424
+      indy_20161026_03: 1321265
+      indy_20161027_03: 1321257
+      indy_20161206_02: 1303721
+      indy_20161207_02: 1302867
+      indy_20161212_02: 1302833
+      indy_20161220_02: 1301046
+      indy_20170123_02: 1167965
+      indy_20170124_01: 1163026
+      indy_20170127_03: 1161225
+      indy_20170131_02: 1300956
+  variables: [vx, vy]
+  variables_description: 2-D cursor velocity (cursor_pos, 10 Hz low-pass, time derivative), in position units of
+    the release per second
+  sessions:
+    - indy_20160622_01
+    - indy_20160624_03
+    - indy_20160627_01
+    - indy_20160630_01
+    - indy_20160915_01
+    - indy_20160916_01
+    - indy_20160921_01
+    - indy_20160927_04
+    - indy_20160927_06
+    - indy_20160930_02
+    - indy_20160930_05
+    - indy_20161005_06
+    - indy_20161006_02
+    - indy_20161007_02
+    - indy_20161011_03
+    - indy_20161013_03
+    - indy_20161014_04
+    - indy_20161017_02
+    - indy_20161024_03
+    - indy_20161025_04
+    - indy_20161026_03
+    - indy_20161027_03
+    - indy_20161206_02
+    - indy_20161207_02
+    - indy_20161212_02
+    - indy_20161220_02
+    - indy_20170123_02
+    - indy_20170124_01
+    - indy_20170127_03
+    - indy_20170131_02
+  fig1_session: indy_20160622_01
+  # Supplementary Fig. S2: spike-tracking SNR corner of every session
+  supp_fig_s2_sessions:
+    - indy_20160622_01
+    - indy_20160624_03
+    - indy_20160627_01
+    - indy_20160630_01
+    - indy_20160915_01
+    - indy_20160916_01
+    - indy_20160921_01
+    - indy_20160927_04
+    - indy_20160927_06
+    - indy_20160930_02
+    - indy_20160930_05
+    - indy_20161005_06
+    - indy_20161006_02
+    - indy_20161007_02
+    - indy_20161011_03
+    - indy_20161013_03
+    - indy_20161014_04
+    - indy_20161017_02
+    - indy_20161024_03
+    - indy_20161025_04
+    - indy_20161026_03
+    - indy_20161027_03
+    - indy_20161206_02
+    - indy_20161207_02
+    - indy_20161212_02
+    - indy_20161220_02
+    - indy_20170123_02
+    - indy_20170124_01
+    - indy_20170127_03
+    - indy_20170131_02
+  corner_session:
+    indy_20160622_01: indy_20160622_01
+    indy_20160624_03: indy_20160622_01
+    indy_20160627_01: indy_20160622_01
+    indy_20160630_01: indy_20160622_01
+    indy_20160915_01: indy_20160622_01
+    indy_20160916_01: indy_20160622_01
+    indy_20160921_01: indy_20160622_01
+    indy_20160927_04: indy_20160622_01
+    indy_20160927_06: indy_20160622_01
+    indy_20160930_02: indy_20160622_01
+    indy_20160930_05: indy_20160622_01
+    indy_20161005_06: indy_20160622_01
+    indy_20161006_02: indy_20160622_01
+    indy_20161007_02: indy_20160622_01
+    indy_20161011_03: indy_20160622_01
+    indy_20161013_03: indy_20160622_01
+    indy_20161014_04: indy_20160622_01
+    indy_20161017_02: indy_20160622_01
+    indy_20161024_03: indy_20160622_01
+    indy_20161025_04: indy_20160622_01
+    indy_20161026_03: indy_20160622_01
+    indy_20161027_03: indy_20160622_01
+    indy_20161206_02: indy_20160622_01
+    indy_20161207_02: indy_20160622_01
+    indy_20161212_02: indy_20160622_01
+    indy_20161220_02: indy_20160622_01
+    indy_20170123_02: indy_20160622_01
+    indy_20170124_01: indy_20160622_01
+    indy_20170127_03: indy_20160622_01
+    indy_20170131_02: indy_20160622_01
+
+monkey_n:
+  name: Monkey N
+  reference: "Karpowicz BM et al. Few-shot algorithms for consistent neural decoding (FALCON) benchmark. NeurIPS 37 (2024);
+    Nason SR et al. Neuron 109, 3164-3177 (2021)."
+  archive:
+    repository: dandi
+    dandiset: "000953"
+    version: draft
+    license: CC BY 4.0
+    asset_folder: sub-MonkeyN-held-in-calib
+    asset_suffix: _behavior+ecephys.nwb
+  variables: [v_index, v_mrs]
+  variables_description: velocity of the index finger and of the middle-ring-small finger group (finger_pos, 10 Hz low-pass,
+    time derivative)
+  sessions:
+    - sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+    - sub-MonkeyN-held-in-calib_ses-2020-10-19-Run2
+    - sub-MonkeyN-held-in-calib_ses-2020-10-20-Run1
+    - sub-MonkeyN-held-in-calib_ses-2020-10-20-Run2
+    - sub-MonkeyN-held-in-calib_ses-2020-10-27-Run1
+    - sub-MonkeyN-held-in-calib_ses-2020-10-27-Run2
+    - sub-MonkeyN-held-in-calib_ses-2020-10-28-Run1
+  fig1_session: sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+  corner_session:
+    sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1: sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+    sub-MonkeyN-held-in-calib_ses-2020-10-19-Run2: sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+    sub-MonkeyN-held-in-calib_ses-2020-10-20-Run1: sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+    sub-MonkeyN-held-in-calib_ses-2020-10-20-Run2: sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+    sub-MonkeyN-held-in-calib_ses-2020-10-27-Run1: sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+    sub-MonkeyN-held-in-calib_ses-2020-10-27-Run2: sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+    sub-MonkeyN-held-in-calib_ses-2020-10-28-Run1: sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1
+
+monkey_lni:
+  name: Monkeys L + Ni
+  reference: "Brochier T et al. Massively parallel recordings in macaque motor cortex during an instructed delayed
+    reach-to-grasp task. Sci Data 5, 180055 (2018)."
+  archive:
+    repository: G-Node GIN
+    doi: 10.12751/g-node.f83565
+    license: CC BY 4.0
+    url: https://gin.g-node.org/INT/multielectrode_grasp
+    folder: datasets_blackrock
+  variables: [grip_force, load_force]
+  variables_description: grip force (mean of the four grip sensors) and load force, 10 Hz low-pass, rest level removed, in
+    units of the session SD
+  sessions:
+    - i140703-001
+    - l101210-001
+  fig1_session: null
+  corner_session:
+    i140703-001: i140703-001
+    l101210-001: l101210-001
+  # per session: the monkey and the authors' offline spike sort (the .nev without a suffix carries the online sort)
+  offline_sort:
+    i140703-001: {subject: Ni, sorted_nev: i140703-001-03}
+    l101210-001: {subject: L, sorted_nev: l101210-001-02}
+
+rat:
+  name: Rat
+  reference: "Petersen PC, Buzsaki G. Cooling of medial septum reveals theta phase lag coordination of hippocampal cell
+    assemblies. Neuron 107, 731-744 (2020)."
+  archive:
+    repository: dandi
+    dandiset: "000059"
+    version: "0.250624.0444"
+    license: CC BY 4.0
+    raw_suffix: _desc-raw_ecephys.nwb
+    processed_suffix: _desc-processed_behavior+ecephys.nwb
+  variables: [speed]
+  variables_description: running speed (the authors' SubjectSpeed), clipped at 100 cm/s
+  sessions:
+    - sub-MS10_ses-Peter-MS10-170307-154746-concat
+    - sub-MS10_ses-Peter-MS10-170311-180956-concat
+    - sub-MS10_ses-Peter-MS10-170313-122631-concat
+    - sub-MS10_ses-Peter-MS10-170314-163038
+    - sub-MS10_ses-Peter-MS10-170317-153237-concat
+    - sub-MS10_ses-Peter-MS10-170319-180352-concat
+    - sub-MS10_ses-Peter-MS10-170320-212321-concat
+    - sub-MS10_ses-Peter-MS10-170321-164406-concat
+    - sub-MS10_ses-Peter-MS10-170323-173246
+    - sub-MS12_ses-Peter-MS12-170713-093400-concat
+    - sub-MS12_ses-Peter-MS12-170714-122034-concat
+    - sub-MS12_ses-Peter-MS12-170716-172307-concat
+    - sub-MS12_ses-Peter-MS12-170717-111614-concat
+    - sub-MS12_ses-Peter-MS12-170718-101720-concat
+    - sub-MS12_ses-Peter-MS12-170719-095305-concat
+    - sub-MS12_ses-Peter-MS12-170720-093528-concat
+    - sub-MS12_ses-Peter-MS12-170723-141121-concat
+    - sub-MS13_ses-Peter-MS13-171127-133330-concat
+    - sub-MS13_ses-Peter-MS13-171128-113924-concat
+    - sub-MS13_ses-Peter-MS13-171129-105507-concat
+    - sub-MS13_ses-Peter-MS13-171130-121758-concat
+    - sub-MS13_ses-Peter-MS13-171201-130527-concat
+    - sub-MS21_ses-Peter-MS21-180621-141817-concat
+    - sub-MS21_ses-Peter-MS21-180622-174411
+    - sub-MS21_ses-Peter-MS21-180623-170717-concat
+    - sub-MS21_ses-Peter-MS21-180625-153927-concat
+    - sub-MS21_ses-Peter-MS21-180627-143449-concat
+    - sub-MS21_ses-Peter-MS21-180628-155921-concat
+    - sub-MS21_ses-Peter-MS21-180629-110332-concat
+    - sub-MS21_ses-Peter-MS21-180711-112927-concat
+    - sub-MS21_ses-Peter-MS21-180719-155941-concat
+    - sub-MS21_ses-Peter-MS21-180720-110037-concat
+    - sub-MS21_ses-Peter-MS21-180724-144402-concat
+    - sub-MS21_ses-Peter-MS21-180730-120605-concat
+    - sub-MS21_ses-Peter-MS21-180802-120147-concat
+    - sub-MS21_ses-Peter-MS21-180803-142301-concat
+    - sub-MS22_ses-Peter-MS22-180621-131028-concat
+    - sub-MS22_ses-Peter-MS22-180622-115734-concat
+    - sub-MS22_ses-Peter-MS22-180623-170141-concat
+    - sub-MS22_ses-Peter-MS22-180625-162932-concat
+    - sub-MS22_ses-Peter-MS22-180626-110916-concat
+    - sub-MS22_ses-Peter-MS22-180627-114856-concat
+    - sub-MS22_ses-Peter-MS22-180628-120341-concat
+    - sub-MS22_ses-Peter-MS22-180629-110319-concat
+    - sub-MS22_ses-Peter-MS22-180711-112912-concat
+    - sub-MS22_ses-Peter-MS22-180712-102504-concat
+    - sub-MS22_ses-Peter-MS22-180719-122813-concat
+    - sub-MS22_ses-Peter-MS22-180720-110055-concat
+    - sub-MS22_ses-Peter-MS22-180724-144421-concat
+  fig1_session: sub-MS10_ses-Peter-MS10-170307-154746-concat
+  corner_session:
+    sub-MS10_ses-Peter-MS10-170307-154746-concat: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS10_ses-Peter-MS10-170311-180956-concat: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS10_ses-Peter-MS10-170313-122631-concat: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS10_ses-Peter-MS10-170314-163038: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS10_ses-Peter-MS10-170317-153237-concat: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS10_ses-Peter-MS10-170319-180352-concat: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS10_ses-Peter-MS10-170320-212321-concat: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS10_ses-Peter-MS10-170321-164406-concat: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS10_ses-Peter-MS10-170323-173246: sub-MS10_ses-Peter-MS10-170307-154746-concat
+    sub-MS12_ses-Peter-MS12-170713-093400-concat: sub-MS12_ses-Peter-MS12-170713-093400-concat
+    sub-MS12_ses-Peter-MS12-170714-122034-concat: sub-MS12_ses-Peter-MS12-170713-093400-concat
+    sub-MS12_ses-Peter-MS12-170716-172307-concat: sub-MS12_ses-Peter-MS12-170713-093400-concat
+    sub-MS12_ses-Peter-MS12-170717-111614-concat: sub-MS12_ses-Peter-MS12-170713-093400-concat
+    sub-MS12_ses-Peter-MS12-170718-101720-concat: sub-MS12_ses-Peter-MS12-170713-093400-concat
+    sub-MS12_ses-Peter-MS12-170719-095305-concat: sub-MS12_ses-Peter-MS12-170713-093400-concat
+    sub-MS12_ses-Peter-MS12-170720-093528-concat: sub-MS12_ses-Peter-MS12-170713-093400-concat
+    sub-MS12_ses-Peter-MS12-170723-141121-concat: sub-MS12_ses-Peter-MS12-170713-093400-concat
+    sub-MS13_ses-Peter-MS13-171127-133330-concat: sub-MS13_ses-Peter-MS13-171127-133330-concat
+    sub-MS13_ses-Peter-MS13-171128-113924-concat: sub-MS13_ses-Peter-MS13-171127-133330-concat
+    sub-MS13_ses-Peter-MS13-171129-105507-concat: sub-MS13_ses-Peter-MS13-171127-133330-concat
+    sub-MS13_ses-Peter-MS13-171130-121758-concat: sub-MS13_ses-Peter-MS13-171127-133330-concat
+    sub-MS13_ses-Peter-MS13-171201-130527-concat: sub-MS13_ses-Peter-MS13-171127-133330-concat
+    sub-MS21_ses-Peter-MS21-180621-141817-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180622-174411: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180623-170717-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180625-153927-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180627-143449-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180628-155921-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180629-110332-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180711-112927-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180719-155941-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180720-110037-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180724-144402-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180730-120605-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180802-120147-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS21_ses-Peter-MS21-180803-142301-concat: sub-MS21_ses-Peter-MS21-180622-174411
+    sub-MS22_ses-Peter-MS22-180621-131028-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180622-115734-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180623-170141-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180625-162932-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180626-110916-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180627-114856-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180628-120341-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180629-110319-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180711-112912-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180712-102504-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180719-122813-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180720-110055-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+    sub-MS22_ses-Peter-MS22-180724-144421-concat: sub-MS22_ses-Peter-MS22-180621-131028-concat
+  # release units left out of Recording.units: the seven units of this session whose spike-triggered averages are broad
+  # slow waves (0.5-2.4 mV) rather than spikes (Fig. 1 and Supplementary Fig. S1)
+  excluded_units:
+    sub-MS10_ses-Peter-MS10-170307-154746-concat: [126, 175, 218, 233, 249, 312, 369]
+
+mouse:
+  name: Mouse
+  reference: "Zempolich G, Schneider D. A shared cortical manifold links sensory error to motor planning. DANDI Archive (2026)."
+  archive:
+    repository: dandi
+    dandiset: "001259"
+    version: "0.261013.2200"
+    license: CC BY 4.0
+    asset_suffix: _behavior+ecephys+image.nwb
+  variables: [v_lever]
+  variables_description: lever velocity (rotary encoder counts per second, 10 Hz low-pass, time derivative)
+  sessions:
+    - sub-m74_ses-240815
+    - sub-m75_ses-240817
+    - sub-m76_ses-240815
+    - sub-m77_ses-240812
+    - sub-m78_ses-240812
+    - sub-m78_ses-240813
+    - sub-m79_ses-240819
+    - sub-m80_ses-240819
+    - sub-m81_ses-240817
+  fig1_session: sub-m74_ses-240815
+  corner_session:
+    sub-m74_ses-240815: sub-m74_ses-240815
+    sub-m75_ses-240817: sub-m75_ses-240817
+    sub-m76_ses-240815: sub-m76_ses-240815
+    sub-m77_ses-240812: sub-m77_ses-240812
+    sub-m78_ses-240812: sub-m78_ses-240812
+    sub-m78_ses-240813: sub-m78_ses-240813
+    sub-m79_ses-240819: sub-m79_ses-240819
+    sub-m80_ses-240819: sub-m80_ses-240819
+    sub-m81_ses-240817: sub-m81_ses-240817

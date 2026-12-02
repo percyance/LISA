@@ -1,0 +1,32 @@
+stage,designator,part,value,unit,note
+Playback,R1,resistor,10.0e3,ohm,attenuator series resistor; 1/1006 together with R2 and the generator's 50 ohm output
+Playback,R2,resistor,10.0,ohm,attenuator shunt resistor across the amplifier inputs
+Playback,C1,capacitor,10e-9,F,across R2
+Amplifier,U1,AD8429,,,instrumentation amplifier
+Amplifier,R3,resistor,60.4,ohm,gain resistor: gain 1 + 6 kohm / R3 = 100.3
+High-pass,U2A,OPA1612,,,unity-gain Sallen-Key high-pass (2nd-order Butterworth)
+High-pass,C6,capacitor,10e-9,F,
+High-pass,C7,capacitor,10e-9,F,
+High-pass,R5,resistor,,ohm,per recording (corner table): capacitor junction to output; R5 = 1 / (2 sqrt(2) pi fc C)
+High-pass,R4,resistor,,ohm,per recording (corner table): non-inverting input to ground; R4 = 2 R5 (Q 0.71)
+Gain,U2B,OPA1612,,,inverting amplifier
+Gain,R6,resistor,1.00e3,ohm,input resistor
+Gain,R7,resistor,200.9e3,ohm,feedback resistor; gain -R7 / R6 = -200
+Gain,Cf1,capacitor,6.8e-12,F,in parallel with R7
+Gain,C8,capacitor,1e-6,F,PET film; couples the gain stage to the rectifier
+Rectifier,U3,OPA1612,,,precision full-wave rectifier
+Rectifier,R8,resistor,10.0e3,ohm,Rr; R8 to R13 matched 0.1 %; Rr/2 made of two in parallel
+Rectifier,R9,resistor,10.0e3,ohm,Rr
+Rectifier,R10,resistor,10.0e3,ohm,Rr
+Rectifier,R11,resistor,10.0e3,ohm,Rr
+Rectifier,R12,resistor,10.0e3,ohm,Rr
+Rectifier,R13,resistor,10.0e3,ohm,Rr
+Rectifier,D1,1N4148W,,,
+Rectifier,D2,1N4148W,,,
+RC,R14,resistor,100e3,ohm,tau = R14 C_PPS1 = 100 ms
+RC,C_PPS1,capacitor,1e-6,F,polypropylene film
+RC,U4,OPA388,,,voltage follower on the 3.3 V supply
+ADC,R15,resistor,1.00e3,ohm,
+ADC,C2,capacitor,100e-9,F,
+ADC,Converter,STM32H753,,,"NUCLEO-H753ZI, 16 bit, 50 Hz"
+Supply,,,12,V,+12 V and -12 V; 100 nF and 10 uF at every op-amp

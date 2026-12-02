@@ -1,0 +1,106 @@
+# High-pass corner (Hz) of LISA for every decoded session: the 50 % spike-tracking SNR corner (Methods), rounded
+# to the nearest hertz; written by scripts/st_snr_corners.py. Granularity (corner_session in datasets.yaml):
+# Monkey I and Monkey N one corner per dataset (the session of Fig. 1), Monkeys L + Ni and the mouse one per
+# session, the rats one per animal.
+monkey_i:
+  indy_20160622_01: 511
+  indy_20160624_03: 511
+  indy_20160627_01: 511
+  indy_20160630_01: 511
+  indy_20160915_01: 511
+  indy_20160916_01: 511
+  indy_20160921_01: 511
+  indy_20160927_04: 511
+  indy_20160927_06: 511
+  indy_20160930_02: 511
+  indy_20160930_05: 511
+  indy_20161005_06: 511
+  indy_20161006_02: 511
+  indy_20161007_02: 511
+  indy_20161011_03: 511
+  indy_20161013_03: 511
+  indy_20161014_04: 511
+  indy_20161017_02: 511
+  indy_20161024_03: 511
+  indy_20161025_04: 511
+  indy_20161026_03: 511
+  indy_20161027_03: 511
+  indy_20161206_02: 511
+  indy_20161207_02: 511
+  indy_20161212_02: 511
+  indy_20161220_02: 511
+  indy_20170123_02: 511
+  indy_20170124_01: 511
+  indy_20170127_03: 511
+  indy_20170131_02: 511
+monkey_n:
+  sub-MonkeyN-held-in-calib_ses-2020-10-19-Run1: 433
+  sub-MonkeyN-held-in-calib_ses-2020-10-19-Run2: 433
+  sub-MonkeyN-held-in-calib_ses-2020-10-20-Run1: 433
+  sub-MonkeyN-held-in-calib_ses-2020-10-20-Run2: 433
+  sub-MonkeyN-held-in-calib_ses-2020-10-27-Run1: 433
+  sub-MonkeyN-held-in-calib_ses-2020-10-27-Run2: 433
+  sub-MonkeyN-held-in-calib_ses-2020-10-28-Run1: 433
+monkey_lni:
+  i140703-001: 551
+  l101210-001: 483
+rat:
+  sub-MS10_ses-Peter-MS10-170307-154746-concat: 420
+  sub-MS10_ses-Peter-MS10-170311-180956-concat: 420
+  sub-MS10_ses-Peter-MS10-170313-122631-concat: 420
+  sub-MS10_ses-Peter-MS10-170314-163038: 420
+  sub-MS10_ses-Peter-MS10-170317-153237-concat: 420
+  sub-MS10_ses-Peter-MS10-170319-180352-concat: 420
+  sub-MS10_ses-Peter-MS10-170320-212321-concat: 420
+  sub-MS10_ses-Peter-MS10-170321-164406-concat: 420
+  sub-MS10_ses-Peter-MS10-170323-173246: 420
+  sub-MS12_ses-Peter-MS12-170713-093400-concat: 501
+  sub-MS12_ses-Peter-MS12-170714-122034-concat: 501
+  sub-MS12_ses-Peter-MS12-170716-172307-concat: 501
+  sub-MS12_ses-Peter-MS12-170717-111614-concat: 501
+  sub-MS12_ses-Peter-MS12-170718-101720-concat: 501
+  sub-MS12_ses-Peter-MS12-170719-095305-concat: 501
+  sub-MS12_ses-Peter-MS12-170720-093528-concat: 501
+  sub-MS12_ses-Peter-MS12-170723-141121-concat: 501
+  sub-MS13_ses-Peter-MS13-171127-133330-concat: 556
+  sub-MS13_ses-Peter-MS13-171128-113924-concat: 556
+  sub-MS13_ses-Peter-MS13-171129-105507-concat: 556
+  sub-MS13_ses-Peter-MS13-171130-121758-concat: 556
+  sub-MS13_ses-Peter-MS13-171201-130527-concat: 556
+  sub-MS21_ses-Peter-MS21-180621-141817-concat: 1082
+  sub-MS21_ses-Peter-MS21-180622-174411: 1082
+  sub-MS21_ses-Peter-MS21-180623-170717-concat: 1082
+  sub-MS21_ses-Peter-MS21-180625-153927-concat: 1082
+  sub-MS21_ses-Peter-MS21-180627-143449-concat: 1082
+  sub-MS21_ses-Peter-MS21-180628-155921-concat: 1082
+  sub-MS21_ses-Peter-MS21-180629-110332-concat: 1082
+  sub-MS21_ses-Peter-MS21-180711-112927-concat: 1082
+  sub-MS21_ses-Peter-MS21-180719-155941-concat: 1082
+  sub-MS21_ses-Peter-MS21-180720-110037-concat: 1082
+  sub-MS21_ses-Peter-MS21-180724-144402-concat: 1082
+  sub-MS21_ses-Peter-MS21-180730-120605-concat: 1082
+  sub-MS21_ses-Peter-MS21-180802-120147-concat: 1082
+  sub-MS21_ses-Peter-MS21-180803-142301-concat: 1082
+  sub-MS22_ses-Peter-MS22-180621-131028-concat: 1170
+  sub-MS22_ses-Peter-MS22-180622-115734-concat: 1170
+  sub-MS22_ses-Peter-MS22-180623-170141-concat: 1170
+  sub-MS22_ses-Peter-MS22-180625-162932-concat: 1170
+  sub-MS22_ses-Peter-MS22-180626-110916-concat: 1170
+  sub-MS22_ses-Peter-MS22-180627-114856-concat: 1170
+  sub-MS22_ses-Peter-MS22-180628-120341-concat: 1170
+  sub-MS22_ses-Peter-MS22-180629-110319-concat: 1170
+  sub-MS22_ses-Peter-MS22-180711-112912-concat: 1170
+  sub-MS22_ses-Peter-MS22-180712-102504-concat: 1170
+  sub-MS22_ses-Peter-MS22-180719-122813-concat: 1170
+  sub-MS22_ses-Peter-MS22-180720-110055-concat: 1170
+  sub-MS22_ses-Peter-MS22-180724-144421-concat: 1170
+mouse:
+  sub-m74_ses-240815: 352
+  sub-m75_ses-240817: 381
+  sub-m76_ses-240815: 348
+  sub-m77_ses-240812: 803
+  sub-m78_ses-240812: 307
+  sub-m78_ses-240813: 801
+  sub-m79_ses-240819: 366
+  sub-m80_ses-240819: 339
+  sub-m81_ses-240817: 354
